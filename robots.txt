@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://ssder-seven.vercel.app/sitemap.xml
